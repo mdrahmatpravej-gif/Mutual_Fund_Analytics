@@ -1,0 +1,999 @@
+fund_name,Month,nav
+Axis Large Cap,2013-01,12.33
+Axis Large Cap,2013-02,11.96
+Axis Large Cap,2013-03,12.14
+Axis Large Cap,2013-04,12.77
+Axis Large Cap,2013-05,12.93
+Axis Large Cap,2013-06,12.67
+Axis Large Cap,2013-07,12.43
+Axis Large Cap,2013-08,11.91
+Axis Large Cap,2013-09,12.54
+Axis Large Cap,2013-10,13.62
+Axis Large Cap,2013-11,13.45
+Axis Large Cap,2013-12,13.85
+Axis Large Cap,2014-01,13.29
+Axis Large Cap,2014-02,13.56
+Axis Large Cap,2014-03,14.69
+Axis Large Cap,2014-04,14.75
+Axis Large Cap,2014-05,16.28
+Axis Large Cap,2014-06,17.42
+Axis Large Cap,2014-07,17.18
+Axis Large Cap,2014-08,17.8
+Axis Large Cap,2014-09,18.15
+Axis Large Cap,2014-10,19.0
+Axis Large Cap,2014-11,20.13
+Axis Large Cap,2014-12,19.76
+Axis Large Cap,2015-01,20.55
+Axis Large Cap,2015-02,20.46
+Axis Large Cap,2015-03,19.99
+Axis Large Cap,2015-04,19.22
+Axis Large Cap,2015-05,19.86
+Axis Large Cap,2015-06,19.89
+Axis Large Cap,2015-07,20.52
+Axis Large Cap,2015-08,19.29
+Axis Large Cap,2015-09,19.35
+Axis Large Cap,2015-10,19.64
+Axis Large Cap,2015-11,19.57
+Axis Large Cap,2015-12,19.71
+Axis Large Cap,2016-01,18.73
+Axis Large Cap,2016-02,17.32
+Axis Large Cap,2016-03,18.89
+Axis Large Cap,2016-04,19.49
+Axis Large Cap,2016-05,20.12
+Axis Large Cap,2016-06,20.31
+Axis Large Cap,2016-07,21.06
+Axis Large Cap,2016-08,21.58
+Axis Large Cap,2016-09,21.17
+Axis Large Cap,2016-10,21.17
+Axis Large Cap,2016-11,19.67
+Axis Large Cap,2016-12,19.19
+Axis Large Cap,2017-01,20.17
+Axis Large Cap,2017-02,20.94
+Axis Large Cap,2017-03,21.86
+Axis Large Cap,2017-04,22.75
+Axis Large Cap,2017-05,23.33
+Axis Large Cap,2017-06,23.36
+Axis Large Cap,2017-07,24.78
+Axis Large Cap,2017-08,25.0
+Axis Large Cap,2017-09,24.99
+Axis Large Cap,2017-10,25.83
+Axis Large Cap,2017-11,25.87
+Axis Large Cap,2017-12,26.83
+Axis Large Cap,2018-01,27.14
+Axis Large Cap,2018-02,26.46
+Axis Large Cap,2018-03,26.19
+Axis Large Cap,2018-04,27.95
+Axis Large Cap,2018-05,28.58
+Axis Large Cap,2018-06,28.87
+Axis Large Cap,2018-07,30.56
+Axis Large Cap,2018-08,30.73
+Axis Large Cap,2018-09,28.36
+Axis Large Cap,2018-10,26.93
+Axis Large Cap,2018-11,28.77
+Axis Large Cap,2018-12,28.99
+Axis Large Cap,2019-01,28.74
+Axis Large Cap,2019-02,28.77
+Axis Large Cap,2019-03,30.42
+Axis Large Cap,2019-04,31.0
+Axis Large Cap,2019-05,32.11
+Axis Large Cap,2019-06,32.34
+Axis Large Cap,2019-07,31.2
+Axis Large Cap,2019-08,31.45
+Axis Large Cap,2019-09,33.67
+Axis Large Cap,2019-10,34.11
+Axis Large Cap,2019-11,34.28
+Axis Large Cap,2019-12,34.78
+Axis Large Cap,2020-01,35.02
+Axis Large Cap,2020-02,34.44
+Axis Large Cap,2020-03,28.3
+Axis Large Cap,2020-04,30.71
+Axis Large Cap,2020-05,29.54
+Axis Large Cap,2020-06,31.33
+Axis Large Cap,2020-07,33.04
+Axis Large Cap,2020-08,33.61
+Axis Large Cap,2020-09,33.64
+Axis Large Cap,2020-10,35.03
+Axis Large Cap,2020-11,38.87
+Axis Large Cap,2020-12,42.15
+Axis Large Cap,2021-01,40.1
+Axis Large Cap,2021-02,42.1
+Axis Large Cap,2021-03,42.65
+Axis Large Cap,2021-04,42.71
+Axis Large Cap,2021-05,45.22
+Axis Large Cap,2021-06,46.32
+Axis Large Cap,2021-07,46.91
+Axis Large Cap,2021-08,51.24
+Axis Large Cap,2021-09,51.92
+Axis Large Cap,2021-10,52.36
+Axis Large Cap,2021-11,50.69
+Axis Large Cap,2021-12,51.47
+Axis Large Cap,2022-01,50.0
+Axis Large Cap,2022-02,48.87
+Axis Large Cap,2022-03,49.93
+Axis Large Cap,2022-04,48.02
+Axis Large Cap,2022-05,46.15
+Axis Large Cap,2022-06,43.65
+Axis Large Cap,2022-07,48.31
+Axis Large Cap,2022-08,49.96
+Axis Large Cap,2022-09,48.49
+Axis Large Cap,2022-10,49.93
+Axis Large Cap,2022-11,50.71
+Axis Large Cap,2022-12,49.09
+Axis Large Cap,2023-01,47.21
+Axis Large Cap,2023-02,46.93
+Axis Large Cap,2023-03,46.7
+Axis Large Cap,2023-04,48.4
+Axis Large Cap,2023-05,49.78
+Axis Large Cap,2023-06,51.68
+Axis Large Cap,2023-07,52.84
+Axis Large Cap,2023-08,51.75
+Axis Large Cap,2023-09,52.67
+Axis Large Cap,2023-10,51.56
+Axis Large Cap,2023-11,54.28
+Axis Large Cap,2023-12,58.19
+Axis Large Cap,2024-01,58.2
+Axis Large Cap,2024-02,59.74
+Axis Large Cap,2024-03,62.21
+Axis Large Cap,2024-04,62.61
+Axis Large Cap,2024-05,62.26
+Axis Large Cap,2024-06,66.52
+Axis Large Cap,2024-07,68.43
+Axis Large Cap,2024-08,69.99
+Axis Large Cap,2024-09,71.86
+Axis Large Cap,2024-10,66.47
+Axis Large Cap,2024-11,67.25
+Axis Large Cap,2024-12,66.78
+Axis Large Cap,2025-01,65.27
+Axis Large Cap,2025-02,61.8
+Axis Large Cap,2025-03,65.66
+Axis Large Cap,2025-04,67.59
+Axis Large Cap,2025-05,68.44
+Axis Large Cap,2025-06,70.81
+Axis Large Cap,2025-07,69.16
+Axis Large Cap,2025-08,68.56
+Axis Large Cap,2025-09,68.94
+Axis Large Cap,2025-10,71.22
+Axis Large Cap,2025-11,72.19
+Axis Large Cap,2025-12,71.59
+Axis Large Cap,2026-01,69.63
+Axis Large Cap,2026-02,70.07
+Axis Large Cap,2026-03,62.24
+Axis Large Cap,2026-04,66.58
+Axis Large Cap,2026-05,65.95
+Axis Large Cap,2026-06,68.41
+Axis Large Cap,2026-07,70.65
+Axis Large Cap,2026-08,70.77
+Axis Large Cap,2026-09,66.32
+Axis Large Cap,2026-10,67.6
+Axis Large Cap,2026-11,76.35
+Axis Large Cap,2026-12,75.75
+HDFC Large Cap,2013-01,231.208
+HDFC Large Cap,2013-02,212.897
+HDFC Large Cap,2013-03,210.782
+HDFC Large Cap,2013-04,221.578
+HDFC Large Cap,2013-05,220.397
+HDFC Large Cap,2013-06,211.331
+HDFC Large Cap,2013-07,201.277
+HDFC Large Cap,2013-08,193.1
+HDFC Large Cap,2013-09,202.859
+HDFC Large Cap,2013-10,227.352
+HDFC Large Cap,2013-11,228.713
+HDFC Large Cap,2013-12,236.726
+HDFC Large Cap,2014-01,224.988
+HDFC Large Cap,2014-02,232.405
+HDFC Large Cap,2014-03,255.399
+HDFC Large Cap,2014-04,258.752
+HDFC Large Cap,2014-05,294.928
+HDFC Large Cap,2014-06,316.552
+HDFC Large Cap,2014-07,310.953
+HDFC Large Cap,2014-08,325.687
+HDFC Large Cap,2014-09,326.482
+HDFC Large Cap,2014-10,343.767
+HDFC Large Cap,2014-11,359.593
+HDFC Large Cap,2014-12,348.854
+HDFC Large Cap,2015-01,364.717
+HDFC Large Cap,2015-02,359.295
+HDFC Large Cap,2015-03,347.131
+HDFC Large Cap,2015-04,339.036
+HDFC Large Cap,2015-05,346.354
+HDFC Large Cap,2015-06,341.891
+HDFC Large Cap,2015-07,354.615
+HDFC Large Cap,2015-08,330.634
+HDFC Large Cap,2015-09,328.566
+HDFC Large Cap,2015-10,333.904
+HDFC Large Cap,2015-11,336.388
+HDFC Large Cap,2015-12,329.752
+HDFC Large Cap,2016-01,304.615
+HDFC Large Cap,2016-02,274.963
+HDFC Large Cap,2016-03,315.204
+HDFC Large Cap,2016-04,323.979
+HDFC Large Cap,2016-05,338.598
+HDFC Large Cap,2016-06,346.257
+HDFC Large Cap,2016-07,366.477
+HDFC Large Cap,2016-08,376.841
+HDFC Large Cap,2016-09,374.576
+HDFC Large Cap,2016-10,381.505
+HDFC Large Cap,2016-11,367.307
+HDFC Large Cap,2016-12,360.427
+HDFC Large Cap,2017-01,382.376
+HDFC Large Cap,2017-02,398.536
+HDFC Large Cap,2017-03,412.763
+HDFC Large Cap,2017-04,425.047
+HDFC Large Cap,2017-05,432.128
+HDFC Large Cap,2017-06,428.419
+HDFC Large Cap,2017-07,456.895
+HDFC Large Cap,2017-08,443.889
+HDFC Large Cap,2017-09,437.091
+HDFC Large Cap,2017-10,473.046
+HDFC Large Cap,2017-11,469.372
+HDFC Large Cap,2017-12,479.075
+HDFC Large Cap,2018-01,498.029
+HDFC Large Cap,2018-02,466.969
+HDFC Large Cap,2018-03,443.969
+HDFC Large Cap,2018-04,466.762
+HDFC Large Cap,2018-05,462.523
+HDFC Large Cap,2018-06,452.746
+HDFC Large Cap,2018-07,481.903
+HDFC Large Cap,2018-08,507.216
+HDFC Large Cap,2018-09,476.147
+HDFC Large Cap,2018-10,469.322
+HDFC Large Cap,2018-11,475.78
+HDFC Large Cap,2018-12,483.466
+HDFC Large Cap,2019-01,485.408
+HDFC Large Cap,2019-02,475.654
+HDFC Large Cap,2019-03,524.074
+HDFC Large Cap,2019-04,524.767
+HDFC Large Cap,2019-05,538.186
+HDFC Large Cap,2019-06,538.998
+HDFC Large Cap,2019-07,500.723
+HDFC Large Cap,2019-08,484.318
+HDFC Large Cap,2019-09,498.997
+HDFC Large Cap,2019-10,519.387
+HDFC Large Cap,2019-11,524.64
+HDFC Large Cap,2019-12,523.595
+HDFC Large Cap,2020-01,509.305
+HDFC Large Cap,2020-02,468.77
+HDFC Large Cap,2020-03,361.421
+HDFC Large Cap,2020-04,409.959
+HDFC Large Cap,2020-05,396.412
+HDFC Large Cap,2020-06,423.463
+HDFC Large Cap,2020-07,446.722
+HDFC Large Cap,2020-08,464.393
+HDFC Large Cap,2020-09,443.821
+HDFC Large Cap,2020-10,455.457
+HDFC Large Cap,2020-11,515.621
+HDFC Large Cap,2020-12,557.81
+HDFC Large Cap,2021-01,557.536
+HDFC Large Cap,2021-02,615.772
+HDFC Large Cap,2021-03,605.485
+HDFC Large Cap,2021-04,602.18
+HDFC Large Cap,2021-05,653.143
+HDFC Large Cap,2021-06,659.646
+HDFC Large Cap,2021-07,661.719
+HDFC Large Cap,2021-08,699.104
+HDFC Large Cap,2021-09,731.958
+HDFC Large Cap,2021-10,737.287
+HDFC Large Cap,2021-11,705.55
+HDFC Large Cap,2021-12,721.121
+HDFC Large Cap,2022-01,738.549
+HDFC Large Cap,2022-02,706.61
+HDFC Large Cap,2022-03,736.006
+HDFC Large Cap,2022-04,730.82
+HDFC Large Cap,2022-05,717.209
+HDFC Large Cap,2022-06,690.117
+HDFC Large Cap,2022-07,745.715
+HDFC Large Cap,2022-08,777.122
+HDFC Large Cap,2022-09,746.009
+HDFC Large Cap,2022-10,793.54
+HDFC Large Cap,2022-11,825.006
+HDFC Large Cap,2022-12,802.401
+HDFC Large Cap,2023-01,791.99
+HDFC Large Cap,2023-02,781.038
+HDFC Large Cap,2023-03,786.237
+HDFC Large Cap,2023-04,818.03
+HDFC Large Cap,2023-05,840.956
+HDFC Large Cap,2023-06,877.426
+HDFC Large Cap,2023-07,914.24
+HDFC Large Cap,2023-08,899.78
+HDFC Large Cap,2023-09,931.076
+HDFC Large Cap,2023-10,905.527
+HDFC Large Cap,2023-11,967.748
+HDFC Large Cap,2023-12,1049.399
+HDFC Large Cap,2024-01,1066.729
+HDFC Large Cap,2024-02,1083.267
+HDFC Large Cap,2024-03,1101.852
+HDFC Large Cap,2024-04,1122.735
+HDFC Large Cap,2024-05,1128.447
+HDFC Large Cap,2024-06,1189.042
+HDFC Large Cap,2024-07,1245.664
+HDFC Large Cap,2024-08,1264.332
+HDFC Large Cap,2024-09,1290.646
+HDFC Large Cap,2024-10,1207.167
+HDFC Large Cap,2024-11,1202.551
+HDFC Large Cap,2024-12,1178.567
+HDFC Large Cap,2025-01,1161.853
+HDFC Large Cap,2025-02,1096.798
+HDFC Large Cap,2025-03,1163.681
+HDFC Large Cap,2025-04,1198.244
+HDFC Large Cap,2025-05,1210.253
+HDFC Large Cap,2025-06,1247.848
+HDFC Large Cap,2025-07,1222.703
+HDFC Large Cap,2025-08,1204.701
+HDFC Large Cap,2025-09,1216.062
+HDFC Large Cap,2025-10,1256.681
+HDFC Large Cap,2025-11,1282.041
+HDFC Large Cap,2025-12,1279.953
+HDFC Large Cap,2026-01,1244.189
+HDFC Large Cap,2026-02,1258.181
+HDFC Large Cap,2026-03,1107.286
+HDFC Large Cap,2026-04,1186.278
+HDFC Large Cap,2026-05,1175.104
+HDFC Large Cap,2026-06,1211.25
+HDFC Large Cap,2026-07,1248.061
+HDFC Large Cap,2026-08,1243.32
+HDFC Large Cap,2026-09,1161.706
+HDFC Large Cap,2026-10,1164.952
+HDFC Large Cap,2026-11,1307.529
+HDFC Large Cap,2026-12,1296.967
+ICICI Prudential Large Cap,2013-01,18.78
+ICICI Prudential Large Cap,2013-02,17.87
+ICICI Prudential Large Cap,2013-03,17.67
+ICICI Prudential Large Cap,2013-04,18.43
+ICICI Prudential Large Cap,2013-05,18.61
+ICICI Prudential Large Cap,2013-06,18.07
+ICICI Prudential Large Cap,2013-07,17.89
+ICICI Prudential Large Cap,2013-08,17.62
+ICICI Prudential Large Cap,2013-09,18.44
+ICICI Prudential Large Cap,2013-10,20.22
+ICICI Prudential Large Cap,2013-11,20.02
+ICICI Prudential Large Cap,2013-12,20.44
+ICICI Prudential Large Cap,2014-01,19.75
+ICICI Prudential Large Cap,2014-02,20.42
+ICICI Prudential Large Cap,2014-03,21.83
+ICICI Prudential Large Cap,2014-04,21.87
+ICICI Prudential Large Cap,2014-05,24.05
+ICICI Prudential Large Cap,2014-06,25.54
+ICICI Prudential Large Cap,2014-07,25.89
+ICICI Prudential Large Cap,2014-08,26.9
+ICICI Prudential Large Cap,2014-09,27.23
+ICICI Prudential Large Cap,2014-10,28.73
+ICICI Prudential Large Cap,2014-11,29.74
+ICICI Prudential Large Cap,2014-12,29.06
+ICICI Prudential Large Cap,2015-01,30.86
+ICICI Prudential Large Cap,2015-02,30.89
+ICICI Prudential Large Cap,2015-03,29.99
+ICICI Prudential Large Cap,2015-04,29.12
+ICICI Prudential Large Cap,2015-05,29.93
+ICICI Prudential Large Cap,2015-06,29.56
+ICICI Prudential Large Cap,2015-07,30.84
+ICICI Prudential Large Cap,2015-08,29.05
+ICICI Prudential Large Cap,2015-09,28.92
+ICICI Prudential Large Cap,2015-10,29.42
+ICICI Prudential Large Cap,2015-11,29.45
+ICICI Prudential Large Cap,2015-12,29.29
+ICICI Prudential Large Cap,2016-01,27.84
+ICICI Prudential Large Cap,2016-02,25.55
+ICICI Prudential Large Cap,2016-03,28.28
+ICICI Prudential Large Cap,2016-04,29.19
+ICICI Prudential Large Cap,2016-05,30.06
+ICICI Prudential Large Cap,2016-06,31.07
+ICICI Prudential Large Cap,2016-07,32.69
+ICICI Prudential Large Cap,2016-08,33.34
+ICICI Prudential Large Cap,2016-09,32.92
+ICICI Prudential Large Cap,2016-10,33.36
+ICICI Prudential Large Cap,2016-11,32.15
+ICICI Prudential Large Cap,2016-12,31.87
+ICICI Prudential Large Cap,2017-01,33.3
+ICICI Prudential Large Cap,2017-02,34.76
+ICICI Prudential Large Cap,2017-03,35.61
+ICICI Prudential Large Cap,2017-04,36.4
+ICICI Prudential Large Cap,2017-05,37.27
+ICICI Prudential Large Cap,2017-06,37.14
+ICICI Prudential Large Cap,2017-07,39.38
+ICICI Prudential Large Cap,2017-08,39.27
+ICICI Prudential Large Cap,2017-09,39.06
+ICICI Prudential Large Cap,2017-10,41.4
+ICICI Prudential Large Cap,2017-11,41.32
+ICICI Prudential Large Cap,2017-12,42.68
+ICICI Prudential Large Cap,2018-01,43.68
+ICICI Prudential Large Cap,2018-02,41.82
+ICICI Prudential Large Cap,2018-03,40.48
+ICICI Prudential Large Cap,2018-04,42.53
+ICICI Prudential Large Cap,2018-05,42.35
+ICICI Prudential Large Cap,2018-06,41.61
+ICICI Prudential Large Cap,2018-07,43.82
+ICICI Prudential Large Cap,2018-08,45.63
+ICICI Prudential Large Cap,2018-09,42.65
+ICICI Prudential Large Cap,2018-10,41.39
+ICICI Prudential Large Cap,2018-11,42.2
+ICICI Prudential Large Cap,2018-12,42.77
+ICICI Prudential Large Cap,2019-01,41.97
+ICICI Prudential Large Cap,2019-02,41.97
+ICICI Prudential Large Cap,2019-03,44.62
+ICICI Prudential Large Cap,2019-04,45.07
+ICICI Prudential Large Cap,2019-05,45.78
+ICICI Prudential Large Cap,2019-06,45.75
+ICICI Prudential Large Cap,2019-07,43.24
+ICICI Prudential Large Cap,2019-08,42.79
+ICICI Prudential Large Cap,2019-09,44.88
+ICICI Prudential Large Cap,2019-10,46.08
+ICICI Prudential Large Cap,2019-11,46.7
+ICICI Prudential Large Cap,2019-12,47.26
+ICICI Prudential Large Cap,2020-01,46.73
+ICICI Prudential Large Cap,2020-02,43.73
+ICICI Prudential Large Cap,2020-03,33.81
+ICICI Prudential Large Cap,2020-04,38.56
+ICICI Prudential Large Cap,2020-05,38.25
+ICICI Prudential Large Cap,2020-06,40.56
+ICICI Prudential Large Cap,2020-07,43.06
+ICICI Prudential Large Cap,2020-08,44.59
+ICICI Prudential Large Cap,2020-09,43.58
+ICICI Prudential Large Cap,2020-10,44.74
+ICICI Prudential Large Cap,2020-11,49.84
+ICICI Prudential Large Cap,2020-12,53.97
+ICICI Prudential Large Cap,2021-01,53.44
+ICICI Prudential Large Cap,2021-02,57.41
+ICICI Prudential Large Cap,2021-03,57.42
+ICICI Prudential Large Cap,2021-04,57.58
+ICICI Prudential Large Cap,2021-05,61.17
+ICICI Prudential Large Cap,2021-06,62.06
+ICICI Prudential Large Cap,2021-07,63.31
+ICICI Prudential Large Cap,2021-08,67.62
+ICICI Prudential Large Cap,2021-09,69.63
+ICICI Prudential Large Cap,2021-10,70.85
+ICICI Prudential Large Cap,2021-11,68.51
+ICICI Prudential Large Cap,2021-12,70.14
+ICICI Prudential Large Cap,2022-01,70.97
+ICICI Prudential Large Cap,2022-02,68.59
+ICICI Prudential Large Cap,2022-03,70.64
+ICICI Prudential Large Cap,2022-04,69.36
+ICICI Prudential Large Cap,2022-05,67.98
+ICICI Prudential Large Cap,2022-06,65.23
+ICICI Prudential Large Cap,2022-07,70.25
+ICICI Prudential Large Cap,2022-08,72.86
+ICICI Prudential Large Cap,2022-09,70.76
+ICICI Prudential Large Cap,2022-10,75.13
+ICICI Prudential Large Cap,2022-11,77.55
+ICICI Prudential Large Cap,2022-12,75.42
+ICICI Prudential Large Cap,2023-01,74.19
+ICICI Prudential Large Cap,2023-02,72.89
+ICICI Prudential Large Cap,2023-03,73.2
+ICICI Prudential Large Cap,2023-04,75.45
+ICICI Prudential Large Cap,2023-05,77.58
+ICICI Prudential Large Cap,2023-06,81.17
+ICICI Prudential Large Cap,2023-07,84.55
+ICICI Prudential Large Cap,2023-08,83.73
+ICICI Prudential Large Cap,2023-09,86.16
+ICICI Prudential Large Cap,2023-10,84.33
+ICICI Prudential Large Cap,2023-11,90.18
+ICICI Prudential Large Cap,2023-12,96.64
+ICICI Prudential Large Cap,2024-01,99.64
+ICICI Prudential Large Cap,2024-02,102.24
+ICICI Prudential Large Cap,2024-03,104.8
+ICICI Prudential Large Cap,2024-04,106.65
+ICICI Prudential Large Cap,2024-05,106.71
+ICICI Prudential Large Cap,2024-06,112.98
+ICICI Prudential Large Cap,2024-07,118.55
+ICICI Prudential Large Cap,2024-08,120.13
+ICICI Prudential Large Cap,2024-09,122.7
+ICICI Prudential Large Cap,2024-10,116.11
+ICICI Prudential Large Cap,2024-11,115.91
+ICICI Prudential Large Cap,2024-12,113.6
+ICICI Prudential Large Cap,2025-01,112.26
+ICICI Prudential Large Cap,2025-02,105.54
+ICICI Prudential Large Cap,2025-03,112.83
+ICICI Prudential Large Cap,2025-04,116.91
+ICICI Prudential Large Cap,2025-05,119.11
+ICICI Prudential Large Cap,2025-06,122.55
+ICICI Prudential Large Cap,2025-07,120.57
+ICICI Prudential Large Cap,2025-08,119.6
+ICICI Prudential Large Cap,2025-09,120.66
+ICICI Prudential Large Cap,2025-10,125.05
+ICICI Prudential Large Cap,2025-11,127.77
+ICICI Prudential Large Cap,2025-12,127.17
+ICICI Prudential Large Cap,2026-01,123.16
+ICICI Prudential Large Cap,2026-02,123.6
+ICICI Prudential Large Cap,2026-03,110.11
+ICICI Prudential Large Cap,2026-04,117.64
+ICICI Prudential Large Cap,2026-05,116.43
+ICICI Prudential Large Cap,2026-06,118.73
+ICICI Prudential Large Cap,2026-07,121.2
+ICICI Prudential Large Cap,2026-08,120.05
+ICICI Prudential Large Cap,2026-09,113.22
+ICICI Prudential Large Cap,2026-10,113.46
+ICICI Prudential Large Cap,2026-11,128.03
+ICICI Prudential Large Cap,2026-12,126.23
+Kotak Large Cap,2013-01,114.082
+Kotak Large Cap,2013-02,107.144
+Kotak Large Cap,2013-03,106.864
+Kotak Large Cap,2013-04,112.086
+Kotak Large Cap,2013-05,111.618
+Kotak Large Cap,2013-06,108.976
+Kotak Large Cap,2013-07,104.815
+Kotak Large Cap,2013-08,98.472
+Kotak Large Cap,2013-09,103.365
+Kotak Large Cap,2013-10,116.253
+Kotak Large Cap,2013-11,113.381
+Kotak Large Cap,2013-12,115.613
+Kotak Large Cap,2014-01,112.187
+Kotak Large Cap,2014-02,116.184
+Kotak Large Cap,2014-03,122.896
+Kotak Large Cap,2014-04,123.504
+Kotak Large Cap,2014-05,133.77
+Kotak Large Cap,2014-06,143.124
+Kotak Large Cap,2014-07,144.213
+Kotak Large Cap,2014-08,151.586
+Kotak Large Cap,2014-09,153.038
+Kotak Large Cap,2014-10,161.419
+Kotak Large Cap,2014-11,168.005
+Kotak Large Cap,2014-12,165.779
+Kotak Large Cap,2015-01,178.899
+Kotak Large Cap,2015-02,180.638
+Kotak Large Cap,2015-03,176.101
+Kotak Large Cap,2015-04,170.605
+Kotak Large Cap,2015-05,176.385
+Kotak Large Cap,2015-06,175.588
+Kotak Large Cap,2015-07,183.062
+Kotak Large Cap,2015-08,171.932
+Kotak Large Cap,2015-09,174.058
+Kotak Large Cap,2015-10,175.972
+Kotak Large Cap,2015-11,175.065
+Kotak Large Cap,2015-12,174.154
+Kotak Large Cap,2016-01,165.469
+Kotak Large Cap,2016-02,152.9
+Kotak Large Cap,2016-03,170.293
+Kotak Large Cap,2016-04,173.385
+Kotak Large Cap,2016-05,179.948
+Kotak Large Cap,2016-06,183.72
+Kotak Large Cap,2016-07,192.121
+Kotak Large Cap,2016-08,195.392
+Kotak Large Cap,2016-09,193.507
+Kotak Large Cap,2016-10,193.62
+Kotak Large Cap,2016-11,184.16
+Kotak Large Cap,2016-12,181.713
+Kotak Large Cap,2017-01,190.334
+Kotak Large Cap,2017-02,198.868
+Kotak Large Cap,2017-03,204.851
+Kotak Large Cap,2017-04,210.63
+Kotak Large Cap,2017-05,215.451
+Kotak Large Cap,2017-06,214.655
+Kotak Large Cap,2017-07,224.574
+Kotak Large Cap,2017-08,221.122
+Kotak Large Cap,2017-09,219.059
+Kotak Large Cap,2017-10,229.85
+Kotak Large Cap,2017-11,230.031
+Kotak Large Cap,2017-12,237.828
+Kotak Large Cap,2018-01,244.617
+Kotak Large Cap,2018-02,233.254
+Kotak Large Cap,2018-03,226.614
+Kotak Large Cap,2018-04,238.169
+Kotak Large Cap,2018-05,237.039
+Kotak Large Cap,2018-06,232.681
+Kotak Large Cap,2018-07,248.627
+Kotak Large Cap,2018-08,254.505
+Kotak Large Cap,2018-09,234.938
+Kotak Large Cap,2018-10,222.58
+Kotak Large Cap,2018-11,233.105
+Kotak Large Cap,2018-12,235.546
+Kotak Large Cap,2019-01,232.266
+Kotak Large Cap,2019-02,233.005
+Kotak Large Cap,2019-03,250.166
+Kotak Large Cap,2019-04,252.088
+Kotak Large Cap,2019-05,256.884
+Kotak Large Cap,2019-06,254.303
+Kotak Large Cap,2019-07,240.452
+Kotak Large Cap,2019-08,241.174
+Kotak Large Cap,2019-09,253.33
+Kotak Large Cap,2019-10,264.254
+Kotak Large Cap,2019-11,268.801
+Kotak Large Cap,2019-12,271.883
+Kotak Large Cap,2020-01,272.0
+Kotak Large Cap,2020-02,256.361
+Kotak Large Cap,2020-03,198.24
+Kotak Large Cap,2020-04,224.156
+Kotak Large Cap,2020-05,219.441
+Kotak Large Cap,2020-06,236.832
+Kotak Large Cap,2020-07,254.371
+Kotak Large Cap,2020-08,261.423
+Kotak Large Cap,2020-09,262.668
+Kotak Large Cap,2020-10,270.199
+Kotak Large Cap,2020-11,298.27
+Kotak Large Cap,2020-12,320.036
+Kotak Large Cap,2021-01,315.494
+Kotak Large Cap,2021-02,337.113
+Kotak Large Cap,2021-03,343.047
+Kotak Large Cap,2021-04,341.395
+Kotak Large Cap,2021-05,363.815
+Kotak Large Cap,2021-06,373.839
+Kotak Large Cap,2021-07,379.03
+Kotak Large Cap,2021-08,406.06
+Kotak Large Cap,2021-09,416.893
+Kotak Large Cap,2021-10,418.875
+Kotak Large Cap,2021-11,404.78
+Kotak Large Cap,2021-12,413.817
+Kotak Large Cap,2022-01,411.252
+Kotak Large Cap,2022-02,393.048
+Kotak Large Cap,2022-03,407.478
+Kotak Large Cap,2022-04,399.883
+Kotak Large Cap,2022-05,390.954
+Kotak Large Cap,2022-06,373.286
+Kotak Large Cap,2022-07,404.4
+Kotak Large Cap,2022-08,421.503
+Kotak Large Cap,2022-09,408.159
+Kotak Large Cap,2022-10,427.348
+Kotak Large Cap,2022-11,440.005
+Kotak Large Cap,2022-12,427.409
+Kotak Large Cap,2023-01,421.586
+Kotak Large Cap,2023-02,416.013
+Kotak Large Cap,2023-03,415.909
+Kotak Large Cap,2023-04,430.422
+Kotak Large Cap,2023-05,444.597
+Kotak Large Cap,2023-06,460.287
+Kotak Large Cap,2023-07,474.027
+Kotak Large Cap,2023-08,471.247
+Kotak Large Cap,2023-09,479.954
+Kotak Large Cap,2023-10,465.792
+Kotak Large Cap,2023-11,495.479
+Kotak Large Cap,2023-12,531.864
+Kotak Large Cap,2024-01,534.636
+Kotak Large Cap,2024-02,547.526
+Kotak Large Cap,2024-03,556.822
+Kotak Large Cap,2024-04,570.396
+Kotak Large Cap,2024-05,579.619
+Kotak Large Cap,2024-06,621.689
+Kotak Large Cap,2024-07,648.729
+Kotak Large Cap,2024-08,654.706
+Kotak Large Cap,2024-09,670.802
+Kotak Large Cap,2024-10,628.722
+Kotak Large Cap,2024-11,634.862
+Kotak Large Cap,2024-12,625.522
+Kotak Large Cap,2025-01,609.142
+Kotak Large Cap,2025-02,567.458
+Kotak Large Cap,2025-03,608.041
+Kotak Large Cap,2025-04,629.749
+Kotak Large Cap,2025-05,646.049
+Kotak Large Cap,2025-06,668.299
+Kotak Large Cap,2025-07,653.736
+Kotak Large Cap,2025-08,644.462
+Kotak Large Cap,2025-09,652.835
+Kotak Large Cap,2025-10,678.649
+Kotak Large Cap,2025-11,690.091
+Kotak Large Cap,2025-12,687.76
+Kotak Large Cap,2026-01,670.843
+Kotak Large Cap,2026-02,674.603
+Kotak Large Cap,2026-03,596.73
+Kotak Large Cap,2026-04,642.302
+Kotak Large Cap,2026-05,635.185
+Kotak Large Cap,2026-06,649.754
+Kotak Large Cap,2026-07,665.842
+Kotak Large Cap,2026-08,662.945
+Kotak Large Cap,2026-09,624.151
+Kotak Large Cap,2026-10,624.245
+Kotak Large Cap,2026-11,706.067
+Kotak Large Cap,2026-12,694.419
+Nippon India Large Cap,2013-01,14.6179
+Nippon India Large Cap,2013-02,13.7174
+Nippon India Large Cap,2013-03,13.578
+Nippon India Large Cap,2013-04,14.1086
+Nippon India Large Cap,2013-05,13.9164
+Nippon India Large Cap,2013-06,13.445
+Nippon India Large Cap,2013-07,12.9014
+Nippon India Large Cap,2013-08,12.6214
+Nippon India Large Cap,2013-09,13.1286
+Nippon India Large Cap,2013-10,14.3413
+Nippon India Large Cap,2013-11,14.3277
+Nippon India Large Cap,2013-12,15.1634
+Nippon India Large Cap,2014-01,14.6318
+Nippon India Large Cap,2014-02,15.2367
+Nippon India Large Cap,2014-03,16.4337
+Nippon India Large Cap,2014-04,16.4493
+Nippon India Large Cap,2014-05,18.4698
+Nippon India Large Cap,2014-06,20.1124
+Nippon India Large Cap,2014-07,19.9239
+Nippon India Large Cap,2014-08,20.8633
+Nippon India Large Cap,2014-09,21.3925
+Nippon India Large Cap,2014-10,22.7578
+Nippon India Large Cap,2014-11,23.9915
+Nippon India Large Cap,2014-12,23.6095
+Nippon India Large Cap,2015-01,25.0624
+Nippon India Large Cap,2015-02,25.1922
+Nippon India Large Cap,2015-03,24.8173
+Nippon India Large Cap,2015-04,23.8871
+Nippon India Large Cap,2015-05,24.5983
+Nippon India Large Cap,2015-06,24.3172
+Nippon India Large Cap,2015-07,25.3581
+Nippon India Large Cap,2015-08,24.0781
+Nippon India Large Cap,2015-09,23.5371
+Nippon India Large Cap,2015-10,23.9588
+Nippon India Large Cap,2015-11,24.0853
+Nippon India Large Cap,2015-12,24.0469
+Nippon India Large Cap,2016-01,22.3623
+Nippon India Large Cap,2016-02,20.3216
+Nippon India Large Cap,2016-03,22.7305
+Nippon India Large Cap,2016-04,22.7631
+Nippon India Large Cap,2016-05,23.5294
+Nippon India Large Cap,2016-06,24.2262
+Nippon India Large Cap,2016-07,25.5813
+Nippon India Large Cap,2016-08,26.4558
+Nippon India Large Cap,2016-09,26.2954
+Nippon India Large Cap,2016-10,26.5327
+Nippon India Large Cap,2016-11,25.2121
+Nippon India Large Cap,2016-12,24.8722
+Nippon India Large Cap,2017-01,26.0445
+Nippon India Large Cap,2017-02,27.5949
+Nippon India Large Cap,2017-03,28.6533
+Nippon India Large Cap,2017-04,29.4278
+Nippon India Large Cap,2017-05,30.1017
+Nippon India Large Cap,2017-06,30.4672
+Nippon India Large Cap,2017-07,32.0535
+Nippon India Large Cap,2017-08,31.4141
+Nippon India Large Cap,2017-09,31.1989
+Nippon India Large Cap,2017-10,33.2403
+Nippon India Large Cap,2017-11,33.7852
+Nippon India Large Cap,2017-12,34.7983
+Nippon India Large Cap,2018-01,35.6854
+Nippon India Large Cap,2018-02,34.0453
+Nippon India Large Cap,2018-03,32.4779
+Nippon India Large Cap,2018-04,34.361
+Nippon India Large Cap,2018-05,33.6207
+Nippon India Large Cap,2018-06,33.0638
+Nippon India Large Cap,2018-07,35.068
+Nippon India Large Cap,2018-08,37.0172
+Nippon India Large Cap,2018-09,34.2138
+Nippon India Large Cap,2018-10,33.7681
+Nippon India Large Cap,2018-11,34.6195
+Nippon India Large Cap,2018-12,35.0999
+Nippon India Large Cap,2019-01,34.8539
+Nippon India Large Cap,2019-02,34.3414
+Nippon India Large Cap,2019-03,37.4949
+Nippon India Large Cap,2019-04,37.5606
+Nippon India Large Cap,2019-05,38.5553
+Nippon India Large Cap,2019-06,38.0432
+Nippon India Large Cap,2019-07,35.3053
+Nippon India Large Cap,2019-08,33.5968
+Nippon India Large Cap,2019-09,35.6992
+Nippon India Large Cap,2019-10,37.2339
+Nippon India Large Cap,2019-11,37.6232
+Nippon India Large Cap,2019-12,37.9594
+Nippon India Large Cap,2020-01,37.6321
+Nippon India Large Cap,2020-02,34.9635
+Nippon India Large Cap,2020-03,25.7754
+Nippon India Large Cap,2020-04,29.0772
+Nippon India Large Cap,2020-05,27.8111
+Nippon India Large Cap,2020-06,29.7608
+Nippon India Large Cap,2020-07,31.3942
+Nippon India Large Cap,2020-08,33.6171
+Nippon India Large Cap,2020-09,31.7045
+Nippon India Large Cap,2020-10,32.4778
+Nippon India Large Cap,2020-11,36.7874
+Nippon India Large Cap,2020-12,40.1811
+Nippon India Large Cap,2021-01,39.9285
+Nippon India Large Cap,2021-02,44.1192
+Nippon India Large Cap,2021-03,43.5807
+Nippon India Large Cap,2021-04,43.37
+Nippon India Large Cap,2021-05,46.904
+Nippon India Large Cap,2021-06,47.6383
+Nippon India Large Cap,2021-07,48.6392
+Nippon India Large Cap,2021-08,52.0816
+Nippon India Large Cap,2021-09,54.23
+Nippon India Large Cap,2021-10,54.5479
+Nippon India Large Cap,2021-11,52.6169
+Nippon India Large Cap,2021-12,53.6105
+Nippon India Large Cap,2022-01,54.7458
+Nippon India Large Cap,2022-02,52.1261
+Nippon India Large Cap,2022-03,54.959
+Nippon India Large Cap,2022-04,54.0345
+Nippon India Large Cap,2022-05,52.9128
+Nippon India Large Cap,2022-06,50.8161
+Nippon India Large Cap,2022-07,56.0689
+Nippon India Large Cap,2022-08,58.3873
+Nippon India Large Cap,2022-09,57.2955
+Nippon India Large Cap,2022-10,60.0929
+Nippon India Large Cap,2022-11,62.0074
+Nippon India Large Cap,2022-12,60.2066
+Nippon India Large Cap,2023-01,59.33
+Nippon India Large Cap,2023-02,58.6303
+Nippon India Large Cap,2023-03,59.0553
+Nippon India Large Cap,2023-04,61.8378
+Nippon India Large Cap,2023-05,64.6705
+Nippon India Large Cap,2023-06,67.5552
+Nippon India Large Cap,2023-07,70.8107
+Nippon India Large Cap,2023-08,70.7276
+Nippon India Large Cap,2023-09,72.2725
+Nippon India Large Cap,2023-10,70.1022
+Nippon India Large Cap,2023-11,73.9678
+Nippon India Large Cap,2023-12,80.2143
+Nippon India Large Cap,2024-01,81.5148
+Nippon India Large Cap,2024-02,84.0569
+Nippon India Large Cap,2024-03,86.2324
+Nippon India Large Cap,2024-04,89.0926
+Nippon India Large Cap,2024-05,89.4481
+Nippon India Large Cap,2024-06,94.9416
+Nippon India Large Cap,2024-07,99.038
+Nippon India Large Cap,2024-08,99.3996
+Nippon India Large Cap,2024-09,101.4475
+Nippon India Large Cap,2024-10,96.3789
+Nippon India Large Cap,2024-11,96.7197
+Nippon India Large Cap,2024-12,95.6932
+Nippon India Large Cap,2025-01,92.8772
+Nippon India Large Cap,2025-02,86.9222
+Nippon India Large Cap,2025-03,92.8702
+Nippon India Large Cap,2025-04,95.8147
+Nippon India Large Cap,2025-05,99.1611
+Nippon India Large Cap,2025-06,102.3501
+Nippon India Large Cap,2025-07,100.5941
+Nippon India Large Cap,2025-08,100.3496
+Nippon India Large Cap,2025-09,101.3
+Nippon India Large Cap,2025-10,104.5102
+Nippon India Large Cap,2025-11,105.6844
+Nippon India Large Cap,2025-12,105.3421
+Nippon India Large Cap,2026-01,102.2355
+Nippon India Large Cap,2026-02,103.3052
+Nippon India Large Cap,2026-03,91.4539
+Nippon India Large Cap,2026-04,99.5502
+Nippon India Large Cap,2026-05,98.4656
+Nippon India Large Cap,2026-06,100.4828
+Nippon India Large Cap,2026-07,101.8133
+Nippon India Large Cap,2026-08,101.4885
+Nippon India Large Cap,2026-09,95.6162
+Nippon India Large Cap,2026-10,96.0377
+Nippon India Large Cap,2026-11,108.7914
+Nippon India Large Cap,2026-12,107.7149
+SBI Small Cap,2013-11,12.9509
+SBI Small Cap,2013-12,13.7277
+SBI Small Cap,2014-01,13.6059
+SBI Small Cap,2014-02,14.2102
+SBI Small Cap,2014-03,15.2761
+SBI Small Cap,2014-04,16.194
+SBI Small Cap,2014-05,17.5999
+SBI Small Cap,2014-06,20.0705
+SBI Small Cap,2014-07,21.0652
+SBI Small Cap,2014-08,22.1709
+SBI Small Cap,2014-09,24.2982
+SBI Small Cap,2014-10,24.3031
+SBI Small Cap,2014-11,26.2402
+SBI Small Cap,2014-12,29.2084
+SBI Small Cap,2015-01,30.5936
+SBI Small Cap,2015-02,30.2262
+SBI Small Cap,2015-03,29.3347
+SBI Small Cap,2015-04,30.1525
+SBI Small Cap,2015-05,30.5261
+SBI Small Cap,2015-06,31.1456
+SBI Small Cap,2015-07,33.6861
+SBI Small Cap,2015-08,31.9757
+SBI Small Cap,2015-09,31.9449
+SBI Small Cap,2015-10,33.1814
+SBI Small Cap,2015-11,33.5197
+SBI Small Cap,2015-12,35.7192
+SBI Small Cap,2016-01,32.5066
+SBI Small Cap,2016-02,29.7635
+SBI Small Cap,2016-03,32.3614
+SBI Small Cap,2016-04,34.1348
+SBI Small Cap,2016-05,33.7683
+SBI Small Cap,2016-06,35.2551
+SBI Small Cap,2016-07,36.8836
+SBI Small Cap,2016-08,37.9673
+SBI Small Cap,2016-09,38.6634
+SBI Small Cap,2016-10,41.0564
+SBI Small Cap,2016-11,38.2132
+SBI Small Cap,2016-12,36.6631
+SBI Small Cap,2017-01,39.1862
+SBI Small Cap,2017-02,40.9008
+SBI Small Cap,2017-03,42.7884
+SBI Small Cap,2017-04,44.9968
+SBI Small Cap,2017-05,44.5677
+SBI Small Cap,2017-06,46.3484
+SBI Small Cap,2017-07,48.6537
+SBI Small Cap,2017-08,49.1482
+SBI Small Cap,2017-09,51.961
+SBI Small Cap,2017-10,55.4171
+SBI Small Cap,2017-11,61.9529
+SBI Small Cap,2017-12,66.1565
+SBI Small Cap,2018-01,64.872
+SBI Small Cap,2018-02,62.2774
+SBI Small Cap,2018-03,58.0969
+SBI Small Cap,2018-04,62.9323
+SBI Small Cap,2018-05,58.995
+SBI Small Cap,2018-06,54.0638
+SBI Small Cap,2018-07,56.6181
+SBI Small Cap,2018-08,60.1287
+SBI Small Cap,2018-09,53.3171
+SBI Small Cap,2018-10,51.8851
+SBI Small Cap,2018-11,52.7422
+SBI Small Cap,2018-12,53.8265
+SBI Small Cap,2019-01,51.3507
+SBI Small Cap,2019-02,50.7717
+SBI Small Cap,2019-03,55.663
+SBI Small Cap,2019-04,55.083
+SBI Small Cap,2019-05,56.4804
+SBI Small Cap,2019-06,55.224
+SBI Small Cap,2019-07,51.9017
+SBI Small Cap,2019-08,52.3752
+SBI Small Cap,2019-09,56.147
+SBI Small Cap,2019-10,57.6615
+SBI Small Cap,2019-11,57.9839
+SBI Small Cap,2019-12,57.8093
+SBI Small Cap,2020-01,61.7543
+SBI Small Cap,2020-02,59.45
+SBI Small Cap,2020-03,44.2998
+SBI Small Cap,2020-04,49.4021
+SBI Small Cap,2020-05,47.8748
+SBI Small Cap,2020-06,52.8219
+SBI Small Cap,2020-07,55.3008
+SBI Small Cap,2020-08,62.3588
+SBI Small Cap,2020-09,63.8023
+SBI Small Cap,2020-10,64.0422
+SBI Small Cap,2020-11,73.1105
+SBI Small Cap,2020-12,78.1396
+SBI Small Cap,2021-01,77.8537
+SBI Small Cap,2021-02,85.7878
+SBI Small Cap,2021-03,87.4737
+SBI Small Cap,2021-04,90.4752
+SBI Small Cap,2021-05,97.38
+SBI Small Cap,2021-06,100.9756
+SBI Small Cap,2021-07,105.3714
+SBI Small Cap,2021-08,105.6214
+SBI Small Cap,2021-09,110.1672
+SBI Small Cap,2021-10,113.6715
+SBI Small Cap,2021-11,114.6061
+SBI Small Cap,2021-12,116.5135
+SBI Small Cap,2022-01,115.1383
+SBI Small Cap,2022-02,109.8735
+SBI Small Cap,2022-03,113.3881
+SBI Small Cap,2022-04,116.4371
+SBI Small Cap,2022-05,111.3985
+SBI Small Cap,2022-06,107.3447
+SBI Small Cap,2022-07,115.8262
+SBI Small Cap,2022-08,124.7127
+SBI Small Cap,2022-09,126.7384
+SBI Small Cap,2022-10,127.6411
+SBI Small Cap,2022-11,129.5097
+SBI Small Cap,2022-12,127.3348
+SBI Small Cap,2023-01,124.3138
+SBI Small Cap,2023-02,122.8701
+SBI Small Cap,2023-03,121.7144
+SBI Small Cap,2023-04,127.1712
+SBI Small Cap,2023-05,132.2913
+SBI Small Cap,2023-06,138.0883
+SBI Small Cap,2023-07,146.1582
+SBI Small Cap,2023-08,150.2306
+SBI Small Cap,2023-09,151.2497
+SBI Small Cap,2023-10,147.5626
+SBI Small Cap,2023-11,157.4314
+SBI Small Cap,2023-12,161.2357
+SBI Small Cap,2024-01,167.0853
+SBI Small Cap,2024-02,169.9634
+SBI Small Cap,2024-03,167.8136
+SBI Small Cap,2024-04,181.4347
+SBI Small Cap,2024-05,183.555
+SBI Small Cap,2024-06,197.8755
+SBI Small Cap,2024-07,208.4358
+SBI Small Cap,2024-08,208.4167
+SBI Small Cap,2024-09,213.8541
+SBI Small Cap,2024-10,204.7065
+SBI Small Cap,2024-11,203.2306
+SBI Small Cap,2024-12,202.025
+SBI Small Cap,2025-01,185.8927
+SBI Small Cap,2025-02,167.2753
+SBI Small Cap,2025-03,178.5628
+SBI Small Cap,2025-04,181.8527
+SBI Small Cap,2025-05,192.6784
+SBI Small Cap,2025-06,200.3178
+SBI Small Cap,2025-07,197.489
+SBI Small Cap,2025-08,193.7537
+SBI Small Cap,2025-09,193.8822
+SBI Small Cap,2025-10,199.8234
+SBI Small Cap,2025-11,194.979
+SBI Small Cap,2025-12,193.7724
+SBI Small Cap,2026-01,183.301
+SBI Small Cap,2026-02,184.7579
+SBI Small Cap,2026-03,169.3706
+SBI Small Cap,2026-04,193.4131
+SBI Small Cap,2026-05,193.6836
+SBI Small Cap,2026-06,206.8355
+SBI Small Cap,2026-07,204.7896
+SBI Small Cap,2026-08,217.6184
+SBI Small Cap,2026-09,208.5182
+SBI Small Cap,2026-10,197.8812
+SBI Small Cap,2026-11,212.5072
+SBI Small Cap,2026-12,212.4883
