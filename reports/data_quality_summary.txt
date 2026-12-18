@@ -1,0 +1,8 @@
+
+DATA QUALITY SUMMARY
+
+Total Fund Master Codes: 40
+Codes Found in NAV History: 40
+Missing AMFI Codes: 0
+
+Missing Codes: []
